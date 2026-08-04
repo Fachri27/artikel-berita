@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+    <defs>
+        <linearGradient id="base" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#0c220c" />
+            <stop offset="100%" stop-color="#0B1E07" />
+        </linearGradient>
+        <radialGradient id="ember" cx="50%" cy="103%" r="70%">
+            <stop offset="0%" stop-color="#c45416" stop-opacity="0.30" />
+            <stop offset="55%" stop-color="#c45416" stop-opacity="0.05" />
+            <stop offset="100%" stop-color="#c45416" stop-opacity="0" />
+        </radialGradient>
+    </defs>
+
+    <rect width="1600" height="900" fill="url(#base)" />
+
+    <!-- Garis kontur — tiga puncak elevasi, vernakular peta topografi -->
+    <g fill="none" stroke="#5c6e4b" stroke-width="1.4">
+        <g transform="translate(360 600)" opacity="0.55">
+            <ellipse rx="330" ry="190" opacity="0.05" />
+            <ellipse rx="262" ry="150" opacity="0.08" />
+            <ellipse rx="196" ry="112" opacity="0.10" />
+            <ellipse rx="134" ry="76" opacity="0.13" />
+            <ellipse rx="82" ry="46" opacity="0.16" />
+            <ellipse rx="42" ry="23" opacity="0.20" />
+        </g>
+        <g transform="translate(1010 520) rotate(-7)" opacity="0.65">
+            <ellipse rx="372" ry="208" opacity="0.05" />
+            <ellipse rx="300" ry="166" opacity="0.08" />
+            <ellipse rx="228" ry="124" opacity="0.10" />
+            <ellipse rx="160" ry="86" opacity="0.13" />
+            <ellipse rx="100" ry="52" opacity="0.16" />
+            <ellipse rx="54" ry="28" opacity="0.20" />
+            <ellipse rx="24" ry="13" opacity="0.24" />
+        </g>
+        <g transform="translate(1380 660) rotate(6)" opacity="0.5">
+            <ellipse rx="210" ry="120" opacity="0.06" />
+            <ellipse rx="150" ry="84" opacity="0.09" />
+            <ellipse rx="96" ry="52" opacity="0.12" />
+            <ellipse rx="52" ry="28" opacity="0.16" />
+        </g>
+    </g>
+
+    <!-- Glow ember di bawah — evokasi api/deforestasi -->
+    <rect width="1600" height="900" fill="url(#ember)" />
+</svg>
